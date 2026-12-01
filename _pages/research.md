@@ -26,7 +26,7 @@ Working Papers
   <li>
   <a href="/files/SZJ_Variable_Profits.pdf"><strong>“Assessing the Effects of Establishment Entry on Competition and Variable Profits”</strong></a> with <em>Joshua Scott</em> and <em>Eddy Junarsin</em>
   <br>
-  <em>Under Review</em>
+  <em>R&R at the Journal of Industry, Trade and Competition</em>
   <details class="abstract">
     <summary>Abstract</summary>
     <div class="body">
